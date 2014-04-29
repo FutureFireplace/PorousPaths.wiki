@@ -10,6 +10,6 @@ Having these time parameters set, it is possible to transfer the cycle into 3D s
 ![Milliseconds and the correlating frames within af 24 FPS Unity setup](http://s30.postimg.org/66cui28pd/Frames_and_time.jpg)
 
 The result is a high end animation of a lion, where both the paws, legs, tail and head are animated very close to real life:
-(video-link coming up)
+[Rendered video of animation](http://youtu.be/QXMI1Usr53w)
 
 Within the YouTube video-result, the two other timeline animations of attack and death is also implemented (those two last ones does not meet the same animation standard as the transfered millisecond for millisecond walk cycle above).
