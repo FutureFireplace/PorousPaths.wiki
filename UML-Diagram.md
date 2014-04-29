@@ -1,1 +1,1 @@
-![](http://min.us/i/3BLgYGNzDAKx)
+![](http://i.minus.com/i3BLgYGNzDAKx.png)
