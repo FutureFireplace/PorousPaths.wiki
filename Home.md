@@ -5,7 +5,7 @@ The player takes control of Hetjar, who is a man living in Europe thousands of y
 
 ## 3D Models and Animations
 Hetjar and the enemies in the game are all created in Blender, which is an open source animation application. All animations are made from ground up, which also ended up causing a few problems in the development, when exporting the .fbx files to unity, as some of the animations were attached to the wrong name holder.
-A future implementation of mountain lion is set. This lion have been animated with a high level of detail, and can be seen/experienced in a upcoming release of the game. Watch how the lion animation was done at this page.
+A future implementation of mountain lion is set. This lion have been animated with a high level of detail, and can be seen/experienced in a upcoming release of the game. Watch how the lion animation was done at [this page](https://github.com/FutureFireplace/PorousPaths/wiki/Mountain-lion-animation).
 
 ## Scripting and CSharp
 All the scripting and programming was done in C#, as this is one of the main languages for Unity3D, as well as the language the developers had been using during programming lectures. This made it the obvious choice for choosing a language rather than a language such as JavaScript.
