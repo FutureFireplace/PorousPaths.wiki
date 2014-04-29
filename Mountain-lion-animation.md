@@ -1,4 +1,4 @@
-By grapping a video from YouTube (strictly for development use), it was possible to make a high level animation of a lions movements:
+In the rocky maountain parts of the game, there will be a lion waiting for the player, in an upcoming version. By grapping a video from YouTube (strictly for development use), it was possible to make a high level animation of a lions movements:
 ![A lion walking 17:05 seconds into video clip.](http://s2.postimg.org/jbrpv18jt/lion_Anim1.jpg)
 
 As one can see the, used video software editor, Windows Movie Maker, shows the exact millisecond point in time of the start of the lions walk cycle.
